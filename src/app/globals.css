@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #FF3333;
+  --color-brand-light: #ff6666;
+  --color-dark: #050505;
+  --color-dark-muted: #121212;
+  --color-dark-card: rgba(255, 255, 255, 0.03);
+  --color-foreground: #ffffff;
+  --color-foreground-muted: #a1a1aa;
+  
+  --font-bebas: var(--font-bebas-neue);
+  --font-inter: var(--font-inter);
+}
+
+:root {
+  --background: #050505;
+  --foreground: #ffffff;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), sans-serif;
+  overflow-x: hidden;
+}
+
+/* Glassmorphism utilities */
+.glass {
+  background: rgba(20, 20, 20, 0.6);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
